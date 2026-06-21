@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+ body{
+    background-image:url(background.jpg);
+    background-size:130%;
+ }
+
+ /* Responsiveness for Tablet */
+ @media(max-width:786px){
+    .userDetails{
+    width:370px;
+    height: 140px;
+    margin-top:35%;
+  }
+  body{
+    background-repeat: no-repeat;
+    background-image: height 10%;
+    background: cover;
+  }
+
+ }
+
+ /* Responsiveness for Mobile */
+ @media(max-width:576px){
+  .userDetails{
+    width:200px;
+    height: 150px;
+    margin-top: 50%;
+  }
+  body{
+    background-repeat: no-repeat;
+    background-image: height 10%;
+    background: cover;
+  }
+
+ }
+</style>
+<body>
+   
+    <div class="userDetails">
+      <label for="">Enter Your Name:</label>
+      <input type="text" name="name" id="userName"  placeholder="enter your name"><br> <br>
+      <label for="">Enter Your Password:</label>
+       <input type="password" id="userPassword" placeholder="enter your name"><br><br>
+       <a href="index.html" class="userBtn">Login</a>
+    </div>
+
+</body>
+</html>

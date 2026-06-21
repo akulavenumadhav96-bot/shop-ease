@@ -1,0 +1,240 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+    color: white;
+    margin-left: 5px;
+
+   
+}
+/* navbar */
+.navbar{
+    display: flex;
+    align-items: center;
+    background-color: #111;
+     padding: 20px;
+
+}
+.navbar h1{
+    color: white;
+    margin-right:auto;
+    padding-left: 10px;
+
+}
+.navbar input{
+    color: white;
+    margin-right: auto;
+    width: 350px; 
+    height: 35px;
+    border-radius: 10px;
+}
+
+input{
+    color: #111 !important;
+   font-size: 17px;
+   
+}
+
+
+.userBtn{
+
+    display: inline-block;
+    background-color: #4a90e2;
+    color: white;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+.userDetails{
+    text-align: center;
+    margin: 60px auto;
+    padding: 25px;
+    width: 400px;
+    margin-top: 10%;
+    background-color:pink; 
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(242, 238, 238, 0.2);
+}
+
+/* product section */
+.products{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+ }
+
+
+.card{
+    width:100%;
+    border: #111;
+
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+
+.content{
+    padding:15px;
+}
+
+.price{
+    color:green;
+    font-weight:bold;
+}
+
+.btn{
+    width:100%;
+    padding:10px;
+    border:none;
+    background:black;
+    color:white;
+    cursor:pointer;
+}
+/* add wishlist */
+.addWishlist{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+     
+ }
+ .mywishlist h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif; 
+    margin: 0px;
+    background-color: black;
+    color: white; 
+    height:60px;
+    
+    
+  }
+  .mywishlist a{
+    color: black;
+  }
+  #btn{
+    margin-left:47%;
+    height: 30px; 
+    width: 70px; 
+    border-radius: 5px;
+    background-color: aqua;
+  }
+/* add to cart */
+.cartContainer{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.myCart h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif; 
+    margin: 0px;
+    background-color: black;
+    color: white; 
+    height:60px;
+} 
+@media(max-width:1086px){
+.products{
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   gap: 20px;
+   padding: 20px;
+}
+.addWishlist{
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   gap: 20px;
+   padding: 20px;
+    
+}
+.cartContainer{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+}
+
+/* Responsiveness for Tablet */
+
+@media(max-width:992px){
+    .navbar input{
+        width: 200px;
+        height: 30px;
+    }
+    .nav-links{
+        display: flex;
+        font-size: 20px;
+        overflow: hidden;
+    }
+    input{
+        color: #111 !important;
+    }
+ 
+    .products{
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .addWishlist{
+        grid-template-columns: repeat(3, 1fr);
+    }.cartContainer{
+        grid-template-columns: repeat(3,1fr);
+    }
+    
+   
+}
+
+/* Responsiveness for Mobile */
+
+@media(max-width:576px){
+    .nav-links{
+        display: none;
+        position: absolute;
+        top: 60px;
+        right: 10px;
+        flex-direction: column;
+        padding: 10px;
+        border-radius: 5px;
+        background: #333;
+    }
+    .nav-links.active{
+        display: flex;
+    }
+    .menu-toggle{
+        display: block;
+        color: white;
+        font-size: 40px;
+        
+    }
+    .menu-toggle:hover{
+        cursor: pointer;
+    }
+    input{
+        color: #111 !important;
+    }
+    .products{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .addWishlist{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .cartContainer{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+}

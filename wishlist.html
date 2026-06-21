@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="mywishlist">
+        <h1 >My Wishlist</h1><br>
+        <button id="btn"> <a href="index.html"> Home</a></button>
+    </div>
+    <div class="addWishlist" id="addWishlist">
+        
+    </div>
+   <script>
+        const addWishlist=document.getElementById("addWishlist");
+
+let wishlist=JSON.parse(localStorage.getItem("wishlist")) || [];
+displayWishlist();
+
+function displayWishlist(){
+
+    console.log("Wishlist:", wishlist);
+
+    if(wishlist.length===0){
+        addWishlist.innerHTML="<h2>No Wishlist Items</h2>";
+        return;
+    }
+
+    addWishlist.innerHTML="";
+
+    wishlist.forEach((product,index)=>{
+        console.log(product);
+
+        addWishlist.innerHTML += `
+        <div class="card">
+            <img src="${product.image}" alt="${product.title}">
+            <div class="content">
+                <h3>${product.title}</h3>
+                <p class="price">₹${product.price}</p>
+                <button class="btn"
+                        onclick="removeWishlist(${index})">
+                    Remove
+                </button>
+            </div>
+        </div>
+        `;
+    });
+}
+
+function removeWishlist(index){
+
+    wishlist.splice(index,1);
+
+    localStorage.setItem(
+        "wishlist",
+        JSON.stringify(wishlist)
+    );
+
+    displayWishlist();
+}
+   </script>
+
+</body>
+</html>
